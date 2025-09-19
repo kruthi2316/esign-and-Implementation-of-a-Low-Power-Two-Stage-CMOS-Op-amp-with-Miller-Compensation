@@ -1,0 +1,2 @@
+Expression ,Value,Expression ,Value,Expression ,Value,Expression ,Value,Expression ,Value,Expression ,Value,Expression ,Value,Expression ,Value,Expression ,Value
+ymax(deriv(VT("/Vout"))),67.42E6,abs(ymin(deriv(VT("/Vout")))),41.14E6,settlingTime(VT("/Vout") 0.001 nil 0.9 nil 5 nil "time" ),20.01E-6,ymax(deriv(VT("/Vout"))),72.25E6,abs(ymin(deriv(VT("/Vout")))),48.32E6,settlingTime(VT("/Vout") 0.001 nil 0.9 nil 5 nil "time" ),20.01E-6,ymax(deriv(VT("/Vout"))),50.97E6,abs(ymin(deriv(VT("/Vout")))),30.98E6,settlingTime(VT("/Vout") 0.001 nil 0.9 nil 5 nil "time" ),20.01E-6

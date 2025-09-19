@@ -1,0 +1,6 @@
+Test,Output,Min,Max,Mean,Median,Std Dev,Spec,Pass/Fail
+opamp:opamp:1,Vos_mV,-1.27,1.368,15.14e-3,21.61e-3,485.2e-3,< 3,pass
+opamp:opamp:1,CL_Error_pct,151.8e-6,227.9e-3,65e-3,54.42e-3,47.95e-3,< 0.23,pass
+opamp:opamp:1,Vout_DC,598.7e-3,601.4e-3,600e-3,600e-3,485.2e-6,,
+opamp:opamp:1,Sys_Offset,-1.27e-3,1.368e-3,15.14e-6,21.61e-6,485.2e-6,,
+
