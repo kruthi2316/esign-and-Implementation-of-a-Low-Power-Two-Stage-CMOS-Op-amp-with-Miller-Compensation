@@ -75,10 +75,10 @@ Statistical analysis (N=200 runs):
 
 ### 4. Physical Layout
 
-![Layout Implementation](Images/opamp_layout.png)
+![Layout Implementation](Images/opamp_layout_latest.png)
 
 **Layout features:**
-- Area: 85µm × 120µm
+- Area: 38µm × 46µm
 - Interdigitated input pair for matching
 - Common-centroid current mirrors
 - Guard rings for noise isolation
