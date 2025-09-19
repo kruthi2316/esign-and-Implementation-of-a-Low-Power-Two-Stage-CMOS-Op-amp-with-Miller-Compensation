@@ -31,7 +31,7 @@ Design and implementation of a high-performance two-stage CMOS operational ampli
 ### 1. Architecture Selection
 Two-stage Miller-compensated topology selected for optimal trade-off between gain, bandwidth, and stability in low-voltage operation.
 
-![Schematic Diagram](Images/schematic.png)
+![Schematic Diagram](Images/Schematic.png)
 
 **Key advantages:**
 - Superior output swing compared to cascode architectures
